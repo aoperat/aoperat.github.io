@@ -134,6 +134,7 @@ pwa:
       - "/talk3"
       - "/saju"
       - "/jeongcheogi-problems"
+      - "/portfolio"
 
       # - "/example"  # "/example/*" 주소는 캐시에서 제외됨
 
